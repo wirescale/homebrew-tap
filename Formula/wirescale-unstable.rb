@@ -2,17 +2,17 @@
 class WirescaleUnstable < Formula
   desc "wirescale — hub-and-spoke VPN: daemon (wirescaled) + CLI (wirescale) (unstable/dev channel)"
   homepage "https://github.com/wirescale"
-  version "1.0.1.dev53"
+  version "1.0.1.dev54"
     conflicts_with "wirescale", "wirescale-agent-unstable", because: "wirescale and wirescale-unstable are alternative packages"
 
   on_macos do
     on_arm do
-      url "https://tap.wirescale.org/wirescale-1.0.1.dev53-darwin-arm64.tar.gz"
-      sha256 "6f8401e218513d67a7301313d88b97fced3b27b9023c833916a6674f9cc2b0e4"
+      url "https://tap.wirescale.org/wirescale-1.0.1.dev54-darwin-arm64.tar.gz"
+      sha256 "dfa8da94355b60347d7883837e31944c563051bfa1c5bdda6c352fb298fb2cb4"
     end
     on_intel do
-      url "https://tap.wirescale.org/wirescale-1.0.1.dev53-darwin-amd64.tar.gz"
-      sha256 "bc1684f39ed75ac9a16b20630fb96418322b7fb5ff728359b65fe44eae9c0778"
+      url "https://tap.wirescale.org/wirescale-1.0.1.dev54-darwin-amd64.tar.gz"
+      sha256 "a9ba5589f312789bfc7de01dc8937779b7f9399cd0c6ba4fdca645ae6fc5cb1f"
     end
   end
 
