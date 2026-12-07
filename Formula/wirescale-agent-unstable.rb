@@ -2,17 +2,17 @@
 class WirescaleAgentUnstable < Formula
   desc "wirescale — userspace spoke daemon (wirescale-agent) + CLI (wirescale) (unstable/dev channel)"
   homepage "https://github.com/wirescale"
-  version "1.0.1.dev54"
+  version "1.0.1.dev55"
     conflicts_with "wirescale-agent", "wirescale-unstable", because: "wirescale-agent and wirescale-agent-unstable are alternative packages"
 
   on_macos do
     on_arm do
-      url "https://tap.wirescale.org/wirescale-agent-1.0.1.dev54-darwin-arm64.tar.gz"
-      sha256 "8132302f486a3c18bba7097d6a2dde3020326f8b00ab77cebb1298af7ff49295"
+      url "https://tap.wirescale.org/wirescale-agent-1.0.1.dev55-darwin-arm64.tar.gz"
+      sha256 "bf1649d3dd47f7f3494672bf32aa49791dde4d1bfda4e315b75ea7856bb3dc90"
     end
     on_intel do
-      url "https://tap.wirescale.org/wirescale-agent-1.0.1.dev54-darwin-amd64.tar.gz"
-      sha256 "c02d4e9c0da3291212ab8c061ff8ab5fb96a854d7fd9483519bf75b44e294802"
+      url "https://tap.wirescale.org/wirescale-agent-1.0.1.dev55-darwin-amd64.tar.gz"
+      sha256 "6a8e79868998ea33ffe17e5426a56230f7adb35bdb578d5937c13fe9cbd85b24"
     end
   end
 
