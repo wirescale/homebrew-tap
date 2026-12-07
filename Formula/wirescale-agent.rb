@@ -2,17 +2,17 @@
 class WirescaleAgent < Formula
   desc "wirescale — userspace spoke daemon (wirescale-agent) + CLI (wirescale)"
   homepage "https://github.com/wirescale"
-  version "1.0.0"
+  version "1.0.0.2"
     conflicts_with "wirescale", because: "wirescale and wirescale-agent are alternative packages"
 
   on_macos do
     on_arm do
-      url "https://tap.wirescale.org/wirescale-agent-1.0.0-darwin-arm64.tar.gz"
-      sha256 "7f4b25e36e0349ac20bc8f8db6fc174baf8c37eb1892b7a3031c2aa4d00f2e10"
+      url "https://tap.wirescale.org/wirescale-agent-1.0.0.2-darwin-arm64.tar.gz"
+      sha256 "7b3e53850d4852f0285bc25adbf1eed930563c801c140b9946904ff710d83ca1"
     end
     on_intel do
-      url "https://tap.wirescale.org/wirescale-agent-1.0.0-darwin-amd64.tar.gz"
-      sha256 "c381e5cbe942e76a2cca51334f11856be8d3012469b12d4a3161d55e123eb4e2"
+      url "https://tap.wirescale.org/wirescale-agent-1.0.0.2-darwin-amd64.tar.gz"
+      sha256 "5a611721ba99a3f7fd968db709a019d3f6f0cb6620995e4336429eaa965bbe84"
     end
   end
 

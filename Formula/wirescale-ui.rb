@@ -2,7 +2,7 @@
 class WirescaleUi < Formula
   desc "menu-bar клиент wirescale (Tauri v2 + Svelte 5)"
   homepage "https://github.com/wirescale"
-  version "0.1.1"
+  version "0.1.1.2"
 
   # Сборка GUI пока только под Apple Silicon (aarch64-apple-darwin).
   depends_on arch: :arm64
@@ -10,8 +10,8 @@ class WirescaleUi < Formula
   depends_on "wirescale"
 
   on_macos do
-    url "https://tap.wirescale.org/wirescale-ui-0.1.1-darwin-arm64.tar.gz"
-    sha256 "91a203f67ae9de424dab97e19a8662c6b344a46134f5c01ef85dc938dedb930f"
+    url "https://tap.wirescale.org/wirescale-ui-0.1.1.2-darwin-arm64.tar.gz"
+    sha256 "98e9b326dd0700b62a2ab53118d61baa48a90f733b9d0158e1c748ca1941b6a4"
   end
 
   def install

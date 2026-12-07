@@ -2,17 +2,17 @@
 class Wirescale < Formula
   desc "wirescale — hub-and-spoke VPN: daemon (wirescaled) + CLI (wirescale)"
   homepage "https://github.com/wirescale"
-  version "1.0.0"
+  version "1.0.0.2"
     conflicts_with "wirescale-agent", because: "wirescale and wirescale-agent are alternative packages"
 
   on_macos do
     on_arm do
-      url "https://tap.wirescale.org/wirescale-1.0.0-darwin-arm64.tar.gz"
-      sha256 "6af7caff2194da7e65ef459fb9039649094ceb73d0016e0eb092c49a77b41cf4"
+      url "https://tap.wirescale.org/wirescale-1.0.0.2-darwin-arm64.tar.gz"
+      sha256 "80fa10fe8e5ea5b2b3a79130305ec67f1f6ae44116a11d7df88e31a5ccf894f8"
     end
     on_intel do
-      url "https://tap.wirescale.org/wirescale-1.0.0-darwin-amd64.tar.gz"
-      sha256 "8768136a678f01ab1e3fa667c49a0557ba2d698402d21f066f60604116d5c7a9"
+      url "https://tap.wirescale.org/wirescale-1.0.0.2-darwin-amd64.tar.gz"
+      sha256 "1aeb201b6db25c07c6d78052b314974920b8414c58b309f347492832e929b538"
     end
   end
 
